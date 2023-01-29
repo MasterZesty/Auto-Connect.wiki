@@ -7,4 +7,6 @@ I want to connect with people on LinkedIn, specifically with those who have done
 
 -------------------------------
 
+Date: 30/01/2023
 
+1. Some unusual behavior of a webpage URL = 'https://googlecloudcertified.credential.net/' ==> need to do more research about Web scraping and its limitations.
