@@ -14,8 +14,8 @@ Date: 30/01/2023
 1. Some unusual behavior of a webpage URL = 'https://googlecloudcertified.credential.net/' ==> need to do more research about Web scraping and its limitations.
 
 ------------------------------
-
-### Problems and Solutions in Web Scraping: 04 06 2023 ChatGPT to rescue 💯
+Date: 04/06/2023
+### Problems and Solutions in Web Scraping: ChatGPT to rescue 💯
 
 Problems and Solutions:
 
